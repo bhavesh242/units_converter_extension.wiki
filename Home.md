@@ -5,5 +5,13 @@
 - So, this extension can reduce the human effort to convert units.
 
 ## Working 
+* The initial release of this extension would allow you to perform conversions for the following metrics:
+1. Mass
+2. Temperature
+3. Currency
+4. Time 
+5. Length
+* After the extension is enabled, just navigate to any website say amazon.com and highlight any of the metric listed above. A popup would appear displaying the implemented conversions. For instance if (say) $50 get highlighted, the extension would end up displaying its corresponding value in INR, CAD, Japanese Yen, Swiss Francs and AUD 
+
 ## Functionality
 
