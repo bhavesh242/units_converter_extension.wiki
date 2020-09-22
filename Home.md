@@ -19,7 +19,7 @@
    - ```Length.js``` handles length conversions.
    - ```Mass.js``` handles mass conversions.
    - ```Time.js``` handles Time conversions.
-   - ```Temperature.js``` handles temperature conversions. 
+   - ```Temperature.js``` handles temperature conversions. <br/>
 In all these conversions, the input is first converted to a standard unit and then converted to popular corresponding units. 
 - Main Scripts: This directory consists of ```content_script.js```, ```parser_script.js```, ```popular_units.js```, ```units_objects.js```, and ```utility.js```. 
    - ```content_script.js```: This script reads the data from the webpage and displays the converted results on to the webpage.
